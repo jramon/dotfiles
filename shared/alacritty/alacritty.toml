@@ -1,0 +1,16 @@
+[font]
+size = 13.0
+# Adjusts space between characters (x) and line height (y)
+offset = { x = 0, y = 4 }
+# Centers the text vertically inside the taller line cell (usually half of offset.y)
+glyph_offset = { x = 0, y = 2 }
+
+[font.normal]
+family = "Geist Mono"
+
+[window]
+# Adds blank space (in pixels) around the inside edges of the terminal window
+padding = { x = 14, y = 14 }
+# Distributes any leftover space evenly around the grid when resizing
+dynamic_padding = true
+
